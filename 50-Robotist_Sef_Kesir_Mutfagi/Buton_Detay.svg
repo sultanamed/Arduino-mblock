@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1160" viewBox="0 0 1600 1160" role="img" aria-labelledby="title desc">
+<title id="title">Robotist Şef: butonun çapraz uçlarını breadboard üzerinde bağla</title>
+<desc id="desc">Buton e20, e22, f20, f22 deliklerinde. Arduino dijital 4 pininden c20 deliğine mor jumper gider. h22 deliğinden, Uno GND bağlı üst eksi rayın 10. sırasına siyah jumper gider. c20 ve e20 aynı iletken grupta, h22 ve f22 aynı gruptadır.</desc>
+<rect x="0" y="0" width="1600" height="1160" rx="0" fill="#F7F5ED" stroke="none" stroke-width="1" opacity="1"/>
+<text x="60" y="53" font-family="Arial,sans-serif" font-size="18" fill="#5A7176" font-weight="700" text-anchor="start">ROBOTIST ŞEF  /  BUTON YAKIN PLANI</text>
+<text x="60" y="104" font-family="Arial,sans-serif" font-size="44" fill="#173F46" font-weight="700" text-anchor="start">Çapraz iki köşeyi bağla</text>
+<text x="60" y="144" font-family="Arial,sans-serif" font-size="24" fill="#173F46" font-weight="400" text-anchor="start">7 ve 8 numaralı jumperlar: Arduino 4 → c20     •     h22 → üst eksi (−) ray</text>
+<rect x="60" y="260" width="960" height="542" rx="22" fill="#FFFFFF" stroke="#C9D3CF" stroke-width="2" opacity="1"/>
+<rect x="488" y="318" width="94" height="407" rx="10" fill="#EAE6DA" stroke="none" stroke-width="1" opacity="1"/>
+<text x="535" y="300" font-family="Arial,sans-serif" font-size="14" fill="#5A7176" font-weight="700" text-anchor="middle">ORTA KANAL</text>
+<text x="180" y="299" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">a</text>
+<text x="250" y="299" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">b</text>
+<text x="320" y="299" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">c</text>
+<text x="390" y="299" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">d</text>
+<text x="460" y="299" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">e</text>
+<text x="610" y="299" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">f</text>
+<text x="680" y="299" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">g</text>
+<text x="750" y="299" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">h</text>
+<text x="820" y="299" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">i</text>
+<text x="890" y="299" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">j</text>
+<text x="105" y="338" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">18</text>
+<path d="M180 330 H460" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 330 H890" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180" cy="330" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="250" cy="330" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="320" cy="330" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="390" cy="330" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="460" cy="330" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="610" cy="330" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="680" cy="330" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="750" cy="330" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="820" cy="330" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="890" cy="330" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<text x="105" y="398" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">19</text>
+<path d="M180 390 H460" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 390 H890" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180" cy="390" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="250" cy="390" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="320" cy="390" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="390" cy="390" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="460" cy="390" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="610" cy="390" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="680" cy="390" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="750" cy="390" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="820" cy="390" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="890" cy="390" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<text x="105" y="458" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">20</text>
+<path d="M180 450 H460" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 450 H890" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180" cy="450" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="250" cy="450" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="320" cy="450" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="390" cy="450" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="460" cy="450" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="610" cy="450" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="680" cy="450" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="750" cy="450" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="820" cy="450" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="890" cy="450" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<text x="105" y="518" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">21</text>
+<path d="M180 510 H460" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 510 H890" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180" cy="510" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="250" cy="510" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="320" cy="510" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="390" cy="510" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="460" cy="510" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="610" cy="510" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="680" cy="510" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="750" cy="510" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="820" cy="510" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="890" cy="510" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<text x="105" y="578" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">22</text>
+<path d="M180 570 H460" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 570 H890" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180" cy="570" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="250" cy="570" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="320" cy="570" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="390" cy="570" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="460" cy="570" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="610" cy="570" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="680" cy="570" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="750" cy="570" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="820" cy="570" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="890" cy="570" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<text x="105" y="638" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">23</text>
+<path d="M180 630 H460" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 630 H890" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180" cy="630" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="250" cy="630" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="320" cy="630" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="390" cy="630" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="460" cy="630" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="610" cy="630" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="680" cy="630" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="750" cy="630" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="820" cy="630" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="890" cy="630" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<text x="105" y="698" font-family="Arial,sans-serif" font-size="23" fill="#173F46" font-weight="700" text-anchor="middle">24</text>
+<path d="M180 690 H460" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610 690 H890" fill="none" stroke="#E5EAE6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180" cy="690" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="250" cy="690" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="320" cy="690" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="390" cy="690" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="460" cy="690" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="610" cy="690" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="680" cy="690" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="750" cy="690" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="820" cy="690" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<circle cx="890" cy="690" r="6" fill="#CBD3D1" stroke="#99AAA9" stroke-width="2"/>
+<rect x="164" y="431" width="312" height="38" rx="18" fill="#8A61B5" stroke="none" stroke-width="1" opacity="0.14"/>
+<rect x="594" y="551" width="312" height="38" rx="18" fill="#334B59" stroke="none" stroke-width="1" opacity="0.14"/>
+<circle cx="180" cy="450" r="6" fill="#CBD3D1" stroke="#8A61B5" stroke-width="2"/>
+<circle cx="250" cy="450" r="6" fill="#CBD3D1" stroke="#8A61B5" stroke-width="2"/>
+<circle cx="320" cy="450" r="6" fill="#CBD3D1" stroke="#8A61B5" stroke-width="2"/>
+<circle cx="390" cy="450" r="6" fill="#CBD3D1" stroke="#8A61B5" stroke-width="2"/>
+<circle cx="460" cy="450" r="6" fill="#CBD3D1" stroke="#8A61B5" stroke-width="2"/>
+<circle cx="610" cy="570" r="6" fill="#CBD3D1" stroke="#334B59" stroke-width="2"/>
+<circle cx="680" cy="570" r="6" fill="#CBD3D1" stroke="#334B59" stroke-width="2"/>
+<circle cx="750" cy="570" r="6" fill="#CBD3D1" stroke="#334B59" stroke-width="2"/>
+<circle cx="820" cy="570" r="6" fill="#CBD3D1" stroke="#334B59" stroke-width="2"/>
+<circle cx="890" cy="570" r="6" fill="#CBD3D1" stroke="#334B59" stroke-width="2"/>
+<rect x="438" y="428" width="194" height="164" rx="12" fill="#3E4D53" stroke="#1D3038" stroke-width="3" opacity="1"/>
+<rect x="457" y="444" width="156" height="132" rx="10" fill="#58676C" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="535" cy="510" r="43" fill="#E3E3DB" stroke="#A8B0AE" stroke-width="3"/>
+<circle cx="535" cy="510" r="29" fill="#E8A35D" stroke="#CC7E3E" stroke-width="2"/>
+<rect x="450" y="443" width="20" height="14" rx="3" fill="#CBD4D4" stroke="#8C9E9E" stroke-width="1" opacity="1"/>
+<circle cx="460" cy="450" r="6" fill="#E8EBE7" stroke="#7C9091" stroke-width="2"/>
+<rect x="600" y="443" width="20" height="14" rx="3" fill="#CBD4D4" stroke="#8C9E9E" stroke-width="1" opacity="1"/>
+<circle cx="610" cy="450" r="6" fill="#E8EBE7" stroke="#7C9091" stroke-width="2"/>
+<rect x="450" y="563" width="20" height="14" rx="3" fill="#CBD4D4" stroke="#8C9E9E" stroke-width="1" opacity="1"/>
+<circle cx="460" cy="570" r="6" fill="#E8EBE7" stroke="#7C9091" stroke-width="2"/>
+<rect x="600" y="563" width="20" height="14" rx="3" fill="#CBD4D4" stroke="#8C9E9E" stroke-width="1" opacity="1"/>
+<circle cx="610" cy="570" r="6" fill="#E8EBE7" stroke="#7C9091" stroke-width="2"/>
+<circle cx="460" cy="450" r="11" fill="#8A61B5" stroke="white" stroke-width="3"/>
+<circle cx="610" cy="570" r="11" fill="#334B59" stroke="white" stroke-width="3"/>
+<text x="430" y="417" font-family="Arial,sans-serif" font-size="19" fill="#8A61B5" font-weight="700" text-anchor="end">e20</text>
+<text x="640" y="417" font-family="Arial,sans-serif" font-size="18" fill="#5A7176" font-weight="400" text-anchor="start">f20</text>
+<text x="430" y="615" font-family="Arial,sans-serif" font-size="18" fill="#5A7176" font-weight="400" text-anchor="end">e22</text>
+<text x="640" y="615" font-family="Arial,sans-serif" font-size="19" fill="#334B59" font-weight="700" text-anchor="start">f22</text>
+<text x="535" y="763" font-family="Arial,sans-serif" font-size="22" fill="#173F46" font-weight="700" text-anchor="middle">Buton orta kanalı aşar; dört bacağı deliğe oturur.</text>
+<rect x="70" y="183" width="245" height="61" rx="14" fill="#FFFFFF" stroke="#8A61B5" stroke-width="2" opacity="1"/>
+<text x="192" y="222" font-family="Arial,sans-serif" font-size="24" fill="#8A61B5" font-weight="700" text-anchor="middle">Arduino 4 (D4)</text>
+<path d="M140 244 V450 H320" fill="none" stroke="#F7F5ED" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140 244 V450 H320" fill="none" stroke="#8A61B5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="450" r="9" fill="#8A61B5" stroke="white" stroke-width="2"/>
+<circle cx="285" cy="416" r="19" fill="white" stroke="#8A61B5" stroke-width="3"/>
+<text x="285" y="423" font-family="Arial,sans-serif" font-size="22" fill="#8A61B5" font-weight="700" text-anchor="middle">7</text>
+<text x="320" y="497" font-family="Arial,sans-serif" font-size="22" fill="#8A61B5" font-weight="700" text-anchor="middle">c20</text>
+<rect x="1080" y="200" width="460" height="282" rx="20" fill="#FFFFFF" stroke="#C9D3CF" stroke-width="2" opacity="1"/>
+<text x="1107" y="238" font-family="Arial,sans-serif" font-size="22" fill="#173F46" font-weight="700" text-anchor="start">Ana şemadaki üst eksi (−) ray</text>
+<path d="M1360 267 V406" fill="none" stroke="#8AB5C7" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1397 267 V406" fill="none" stroke="#3987BE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1422" y="285" font-family="Arial,sans-serif" font-size="22" fill="#3987BE" font-weight="700" text-anchor="middle">−</text>
+<circle cx="1360" cy="266" r="5" fill="#E8ECE9" stroke="#8BA4AC" stroke-width="2"/>
+<circle cx="1360" cy="284" r="5" fill="#E8ECE9" stroke="#8BA4AC" stroke-width="2"/>
+<circle cx="1360" cy="302" r="5" fill="#E8ECE9" stroke="#8BA4AC" stroke-width="2"/>
+<circle cx="1360" cy="320" r="5" fill="#E8ECE9" stroke="#8BA4AC" stroke-width="2"/>
+<circle cx="1360" cy="338" r="5" fill="#E8ECE9" stroke="#8BA4AC" stroke-width="2"/>
+<circle cx="1360" cy="356" r="5" fill="#E8ECE9" stroke="#8BA4AC" stroke-width="2"/>
+<circle cx="1360" cy="374" r="5" fill="#E8ECE9" stroke="#8BA4AC" stroke-width="2"/>
+<circle cx="1360" cy="392" r="5" fill="#E8ECE9" stroke="#8BA4AC" stroke-width="2"/>
+<text x="1107" y="290" font-family="Arial,sans-serif" font-size="20" fill="#334B59" font-weight="700" text-anchor="start">4. sıra: Uno GND</text>
+<circle cx="1360" cy="284" r="7" fill="#334B59" stroke="white" stroke-width="2"/>
+<text x="1107" y="326" font-family="Arial,sans-serif" font-size="20" fill="#334B59" font-weight="700" text-anchor="start">6. sıra: sensör GND</text>
+<circle cx="1360" cy="320" r="7" fill="#334B59" stroke="white" stroke-width="2"/>
+<text x="1107" y="398" font-family="Arial,sans-serif" font-size="20" fill="#334B59" font-weight="700" text-anchor="start">10. sıra: buton</text>
+<circle cx="1360" cy="392" r="7" fill="#334B59" stroke="white" stroke-width="2"/>
+<text x="1107" y="452" font-family="Arial,sans-serif" font-size="18" fill="#5A7176" font-weight="400" text-anchor="start">Üç kablo aynı kesintisiz bölüme girer.</text>
+<path d="M750 570 H1040 V499 H1475 V392 H1360" fill="none" stroke="#F7F5ED" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M750 570 H1040 V499 H1475 V392 H1360" fill="none" stroke="#334B59" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="750" cy="570" r="9" fill="#334B59" stroke="white" stroke-width="2"/>
+<circle cx="1360" cy="392" r="9" fill="#334B59" stroke="white" stroke-width="2"/>
+<circle cx="790" cy="612" r="19" fill="white" stroke="#334B59" stroke-width="3"/>
+<text x="790" y="619" font-family="Arial,sans-serif" font-size="22" fill="#334B59" font-weight="700" text-anchor="middle">8</text>
+<circle cx="1450" cy="392" r="19" fill="white" stroke="#334B59" stroke-width="3"/>
+<text x="1450" y="399" font-family="Arial,sans-serif" font-size="22" fill="#334B59" font-weight="700" text-anchor="middle">8</text>
+<text x="750" y="612" font-family="Arial,sans-serif" font-size="22" fill="#334B59" font-weight="700" text-anchor="middle">h22</text>
+<rect x="1080" y="535" width="460" height="267" rx="20" fill="#E8F0EB" stroke="none" stroke-width="1" opacity="1"/>
+<text x="1107" y="579" font-family="Arial,sans-serif" font-size="24" fill="#173F46" font-weight="700" text-anchor="start">Delikleri böyle okuyabilirsin</text>
+<text x="1107" y="625" font-family="Arial,sans-serif" font-size="22" fill="#8A61B5" font-weight="700" text-anchor="start">c20 ile e20 aynı gruptadır.</text>
+<text x="1107" y="665" font-family="Arial,sans-serif" font-size="22" fill="#334B59" font-weight="700" text-anchor="start">h22 ile f22 aynı gruptadır.</text>
+<text x="1107" y="710" font-family="Arial,sans-serif" font-size="20" fill="#173F46" font-weight="400" text-anchor="start">Orta kanal iki tarafı birbirinden ayırır.</text>
+<text x="1107" y="748" font-family="Arial,sans-serif" font-size="20" fill="#173F46" font-weight="400" text-anchor="start">Butona basınca çapraz uçlar birleşir.</text>
+<text x="1107" y="780" font-family="Arial,sans-serif" font-size="20" fill="#173F46" font-weight="400" text-anchor="start">Harici direnç eklemene gerek yok.</text>
+<rect x="60" y="840" width="1480" height="216" rx="20" fill="#FFFFFF" stroke="#C9D3CF" stroke-width="2" opacity="1"/>
+<circle cx="104" cy="895" r="19" fill="white" stroke="#8A61B5" stroke-width="3"/>
+<text x="104" y="902" font-family="Arial,sans-serif" font-size="22" fill="#8A61B5" font-weight="700" text-anchor="middle">7</text>
+<text x="139" y="902" font-family="Arial,sans-serif" font-size="28" fill="#8A61B5" font-weight="700" text-anchor="start">Arduino 4 → c20</text>
+<text x="88" y="947" font-family="Arial,sans-serif" font-size="22" fill="#173F46" font-weight="400" text-anchor="start">Mor kabloyu 20. sıradaki c deliğine tak.</text>
+<text x="88" y="985" font-family="Arial,sans-serif" font-size="22" fill="#173F46" font-weight="400" text-anchor="start">Bu delik butonun e20 bacağına ulaşır.</text>
+<circle cx="851" cy="895" r="19" fill="white" stroke="#334B59" stroke-width="3"/>
+<text x="851" y="902" font-family="Arial,sans-serif" font-size="22" fill="#334B59" font-weight="700" text-anchor="middle">8</text>
+<text x="886" y="902" font-family="Arial,sans-serif" font-size="28" fill="#334B59" font-weight="700" text-anchor="start">h22 → eksi (−) ray</text>
+<text x="835" y="947" font-family="Arial,sans-serif" font-size="22" fill="#173F46" font-weight="400" text-anchor="start">Siyah kabloyu 22. sıradaki h deliğine tak.</text>
+<text x="835" y="985" font-family="Arial,sans-serif" font-size="22" fill="#173F46" font-weight="400" text-anchor="start">Diğer ucu üst eksi rayın 10. sırasına tak.</text>
+<text x="60" y="1094" font-family="Arial,sans-serif" font-size="20" fill="#5A7176" font-weight="400" text-anchor="start">Delik numaraları bu yerleşime aittir. Butonun bacak aralığı farklıysa aynı çapraz bağlantıyı koru.</text>
+<text x="60" y="1128" font-family="Arial,sans-serif" font-size="16" fill="#5A7176" font-weight="400" text-anchor="start">Kaynak: Adafruit, Make It Switch — What About Breadboard Switches?  •  Pinler önce ana şemaya göre bağlanır.</text>
+</svg>

@@ -6,7 +6,17 @@ Her ders; konu anlatımı, devre şeması (Tinkercad/Görsel), Arduino C/C++ kod
 
 ---
 
-## 🐦 Son Arduino Çalışması: Fıstık'ın İlk Uçuşu
+## 👨‍🍳 Son Arduino Çalışması: Robotist Şef · Kesir Mutfağı
+
+[![Robotist Şef: sensörle miktar seç, kesirleri hesapla](./50-Robotist_Sef_Kesir_Mutfagi/Oynanis.png)](./50-Robotist_Sef_Kesir_Mutfagi)
+
+**Tek oyun, iki bağlantı seçeneği:** HC-SR04 mesafe sensörüyle ölçüyü seç; **D4 ayrı buton** veya **D12 joystick düğmesi** ile ekle. Mavi/pembe şeflerle beş tarifte kesirleri öğren, kişi sayısına göre miktarları büyüt ve kurabiyeleri hazırla. Kart olmadan klavyeyle de oynanır.
+
+**[D4 buton ZIP’i](./50-Robotist_Sef_Kesir_Mutfagi/Robotist_Sef_Ogrenci_Paketi.zip?raw=true)** · **[D12 joystick ZIP’i](./50-Robotist_Sef_Kesir_Mutfagi/Robotist_Sef_D12_Ogrenci_Paketi.zip?raw=true)** · **[Bağlantılar ve kurulum](./50-Robotist_Sef_Kesir_Mutfagi)**
+
+---
+
+## 🐦 Fıstık'ın İlk Uçuşu
 
 [![Fıstık'ın İlk Uçuşu: gündüz, gün batımı ve gece rotalarında sensörle uçuş](./49-Fistikin_Ilk_Ucusu/tanitim/Fistikin_Ilk_Ucusu_Afis.png)](./49-Fistikin_Ilk_Ucusu)
 
@@ -69,6 +79,8 @@ Her ders; konu anlatımı, devre şeması (Tinkercad/Görsel), Arduino C/C++ kod
 | **47** | [IR Kumanda ile Kapı Kontrolü](./47-IR_Kumanda_Kapi_Kontrol) | 🟡 Orta Seviye | [İncele](./47-IR_Kumanda_Kapi_Kontrol) |
 | **48** | [Bulut Pilotu — Joystick ile Uçak Oyunu](./48-Bulut_Pilotu_Joystick_Ucak_Oyunu) | 🔴 İleri Seviye | [İncele](./48-Bulut_Pilotu_Joystick_Ucak_Oyunu) |
 | **49** | [Fıstık'ın İlk Uçuşu — Mesafe Sensörlü Kuş Oyunu](./49-Fistikin_Ilk_Ucusu) | 🟡 Orta Seviye | [İncele](./49-Fistikin_Ilk_Ucusu) |
+
+| **50** | [Robotist Şef — Kesir Mutfağı · D4 / D12](./50-Robotist_Sef_Kesir_Mutfagi) | 🟡 Orta Seviye | [İncele](./50-Robotist_Sef_Kesir_Mutfagi) |
 
 *Yeni dersler düzenli olarak eklenecektir!* 🎛️
 
