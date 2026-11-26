@@ -10,8 +10,8 @@
 
 | Elindeki parça | Öğrenci ZIP’i | Yalnız oyun | Bağlantı şeması |
 | --- | --- | --- | --- |
-| Ayrı buton + breadboard · **D4** | [D4 buton paketini indir](Robotist_Sef_Ogrenci_Paketi.zip?raw=true) | [Robotist_Sef.mblock](Robotist_Sef.mblock?raw=true) | [D4 şeması](Baglanti.png) · [Buton yakın görünümü](Buton_Detay.png) |
-| Joystick’in basmalı düğmesi · **D12** | [D12 joystick paketini indir](Robotist_Sef_D12_Ogrenci_Paketi.zip?raw=true) | [Robotist_Sef_D12.mblock](Robotist_Sef_D12.mblock?raw=true) | [D12 şeması](Baglanti_D12.png) |
+| Ayrı buton + breadboard · **D4** | [D4 buton paketini indir](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/50-Robotist_Sef_Kesir_Mutfagi/Robotist_Sef_Ogrenci_Paketi.zip) | [Robotist_Sef.mblock](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/50-Robotist_Sef_Kesir_Mutfagi/Robotist_Sef.mblock) | [D4 şeması](Baglanti.png) · [Buton yakın görünümü](Buton_Detay.png) |
+| Joystick’in basmalı düğmesi · **D12** | [D12 joystick paketini indir](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/50-Robotist_Sef_Kesir_Mutfagi/Robotist_Sef_D12_Ogrenci_Paketi.zip) | [Robotist_Sef_D12.mblock](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/50-Robotist_Sef_Kesir_Mutfagi/Robotist_Sef_D12.mblock) | [D12 şeması](Baglanti_D12.png) |
 
 ## 1 · Önce bağlantıları yap
 
