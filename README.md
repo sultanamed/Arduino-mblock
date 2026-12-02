@@ -6,7 +6,17 @@ Her ders; konu anlatımı, devre şeması (Tinkercad/Görsel), Arduino C/C++ kod
 
 ---
 
-## 👨‍🍳 Son Arduino Çalışması: Robotist Şef · Kesir Mutfağı
+## 📬 Son Arduino Çalışması: Robotist Apartmanı · Avludaki Şenlik
+
+[![Robotist Apartmanı: doğru zili bul ve komşulara yardım et](./51-Robotist_Apartmani/Oynanis.gif)](./51-Robotist_Apartmani)
+
+**Arduino Uno + 4×4 tuş takımı + 16×2 LCD + pasif piezo.** Mavi veya pembe Robotist ile dokuz daireli apartmanda görevleri çöz, doğru paketi seç ve zili çal. **5 temel, 5 orta, 5 zor bölümde** konum, sıralama ve mantık çalış; Robotist'i merdivenlerden komşularına ulaştır.
+
+**[Öğrenci paketini indir (ZIP)](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/51-Robotist_Apartmani/Robotist_Apartmani_Ogrenci_Paketi.zip)** · **[Bağlantılar ve kurulum](./51-Robotist_Apartmani)**
+
+---
+
+## 👨‍🍳 Robotist Şef · Kesir Mutfağı
 
 [![Robotist Şef: sensörle miktar seç, kesirleri hesapla](./50-Robotist_Sef_Kesir_Mutfagi/Oynanis.png)](https://github.com/sultanamed/Arduino-mblock/tree/main/50-Robotist_Sef_Kesir_Mutfagi)
 
@@ -80,6 +90,7 @@ Her ders; konu anlatımı, devre şeması (Tinkercad/Görsel), Arduino C/C++ kod
 | **48** | [Bulut Pilotu — Joystick ile Uçak Oyunu](./48-Bulut_Pilotu_Joystick_Ucak_Oyunu) | 🔴 İleri Seviye | [İncele](./48-Bulut_Pilotu_Joystick_Ucak_Oyunu) |
 | **49** | [Fıstık'ın İlk Uçuşu — Mesafe Sensörlü Kuş Oyunu](./49-Fistikin_Ilk_Ucusu) | 🟡 Orta Seviye | [İncele](./49-Fistikin_Ilk_Ucusu) |
 | **50** | [Robotist Şef — Kesir Mutfağı · D4 / D12](https://github.com/sultanamed/Arduino-mblock/tree/main/50-Robotist_Sef_Kesir_Mutfagi) | 🟡 Orta Seviye | [İncele](https://github.com/sultanamed/Arduino-mblock/tree/main/50-Robotist_Sef_Kesir_Mutfagi) |
+| **51** | [Robotist Apartmanı — Avludaki Şenlik](./51-Robotist_Apartmani) | 🟢🟡🔴 3 Seviye | [İncele](./51-Robotist_Apartmani) |
 
 *Yeni dersler düzenli olarak eklenecektir!* 🎛️
 
