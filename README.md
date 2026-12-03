@@ -12,7 +12,7 @@ Her ders; konu anlatımı, devre şeması (Tinkercad/Görsel), Arduino C/C++ kod
 
 **Arduino Uno + 4×4 tuş takımı + 16×2 LCD + pasif piezo.** Mavi veya pembe Robotist ile dokuz daireli apartmanda görevleri çöz, doğru paketi seç ve zili çal. **5 temel, 5 orta, 5 zor bölümde** konum, sıralama ve mantık çalış; Robotist'i merdivenlerden komşularına ulaştır.
 
-**[Öğrenci paketini indir (ZIP)](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/51-Robotist_Apartmani/Robotist_Apartmani_Ogrenci_Paketi.zip)** · **[Bağlantılar ve kurulum](./51-Robotist_Apartmani)**
+**[Öğrenci paketini indir (ZIP · 9,80 MB)](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/51-Robotist_Apartmani/Robotist_Apartmani_Ogrenci_Paketi.zip)** · **[Bağlantılar ve kurulum](./51-Robotist_Apartmani)**
 
 ---
 

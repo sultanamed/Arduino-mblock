@@ -2,9 +2,11 @@
 
 **Tuş takımını kullan, doğru zili bul, komşulara yardım et.** Mavi veya pembe Robotist ile üç katlı, dokuz daireli apartmanda şenlik hazırlıklarını tamamla. Doğru paketi seç; konum, sıralama ve mantık ipuçlarını çöz. Robotist merdivenlerden çıkar, kapıya gider ve teslimatı yapar.
 
+Mavi ve pembe Robotist merdivenleri çıkarken sırtı dönük adımlarla ilerler; koridorda ve dönüş yolunda yürüyüş animasyonuna, kapıda teslimat animasyonuna geçer.
+
 ![Robotist Apartmanı oynanışı](Oynanis.gif)
 
-**[Öğrenci paketini indir — ZIP](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/51-Robotist_Apartmani/Robotist_Apartmani_Ogrenci_Paketi.zip)**
+**[Öğrenci paketini indir — ZIP · 9,80 MB](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/51-Robotist_Apartmani/Robotist_Apartmani_Ogrenci_Paketi.zip)**
 
 ZIP yalnız **5 dosya** içerir: bir oyun, başlangıç rehberi ve üç bağlantı görseli. Görseller, animasyon kostümleri, sesler ve Uno programı `Robotist_Apartmani.mblock` içine gömülüdür. Ayrı Python, Arduino IDE veya seri köprü kurulumu gerekmez.
 
