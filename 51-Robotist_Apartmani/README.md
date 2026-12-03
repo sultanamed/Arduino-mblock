@@ -16,6 +16,12 @@ ZIP yalnız **5 dosya** içerir: bir oyun, başlangıç rehberi ve üç bağlant
 
 ## Malzemeler ve bağlantılar
 
+![Numaratör, I2C LCD ve Arduino Uno](Kullanilan_Malzemeler.jpg)
+
+[Malzeme görselini indir — JPG · 447 KB](Kullanilan_Malzemeler.jpg) · 1672 × 941 piksel. LCD'nin ön ve arka yüzü aynı parçanın iki görünümüdür.
+
+Görsel, [Parallax](https://www.parallax.com/products/4x4-matrix-membrane-keypad), [ControllersTech](https://shop.controllerstech.com/products/16x2-lcd-display-with-attached-pcf8574-i2c-module) ve [Arduino](https://store.arduino.cc/products/arduino-uno-rev3) ürün fotoğrafları temel alınarak ImageGen ile düzenlenmiştir.
+
 - Arduino Uno ve USB **veri** kablosu
 - 4×4, 16 tuşlu, 8 pinli tuş takımı
 - 16×2 I2C LCD — GND, VCC, SDA, SCL
