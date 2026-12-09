@@ -8,11 +8,11 @@ Her ders; konu anlatımı, devre şeması (Tinkercad/Görsel), Arduino C/C++ kod
 
 ## ⚖️ Son Arduino Çalışması: Mühendis Robotist · Denge Köprüsü
 
-[![Mühendis Robotist: yükü seç, konumu değiştir, dengeyi keşfet](./52/Oyun_Ekrani.jpg)](./52)
+[![Mühendis Robotist: yükü seç, konumu değiştir, dengeyi keşfet](./52-Robotist_Denge_Koprusu/Tanitim.gif)](./52-Robotist_Denge_Koprusu)
 
 **Arduino Uno + joystick + numaratör + LCD + D10 buzzer.** Kolay, orta ve zor üç görevde kütle, destekten uzaklık ve dengeyi keşfet. Joystick ile yükü ilerlet, numaratörle kilogramı gir, **#** ile deneyini başlat. Apartmanı projesinin bağlantıları korunur; kart olmadan klavyeyle de oynanır.
 
-**[Deneme paketini indir (ZIP · 2,38 MB)](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52/Robotist_Denge_Koprusu_Deneme_Paketi.zip)** · **[52 · Oyun, bağlantılar ve kurulum](./52)**
+**[Deneme paketini indir (ZIP · 2,38 MB)](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52-Robotist_Denge_Koprusu/Robotist_Denge_Koprusu_Deneme_Paketi.zip)** · **[52 · Oyun, bağlantılar ve kurulum](./52-Robotist_Denge_Koprusu)**
 
 Otomatik testler geçti; son mBlock oynanışı ve gerçek donanım denemesi bekliyor.
 
@@ -103,7 +103,7 @@ Otomatik testler geçti; son mBlock oynanışı ve gerçek donanım denemesi bek
 | **49** | [Fıstık'ın İlk Uçuşu — Mesafe Sensörlü Kuş Oyunu](./49-Fistikin_Ilk_Ucusu) | 🟡 Orta Seviye | [İncele](./49-Fistikin_Ilk_Ucusu) |
 | **50** | [Robotist Şef — Kesir Mutfağı · D4 / D12](https://github.com/sultanamed/Arduino-mblock/tree/main/50-Robotist_Sef_Kesir_Mutfagi) | 🟡 Orta Seviye | [İncele](https://github.com/sultanamed/Arduino-mblock/tree/main/50-Robotist_Sef_Kesir_Mutfagi) |
 | **51** | [Robotist Apartmanı — Avludaki Şenlik](./51-Robotist_Apartmani) | 🟢🟡🔴 3 Seviye | [İncele](./51-Robotist_Apartmani) |
-| **52** | [Mühendis Robotist — Denge Köprüsü](./52) | 🟢🟡🔴 3 Seviye | [İncele](./52) |
+| **52** | [Mühendis Robotist — Denge Köprüsü](./52-Robotist_Denge_Koprusu) | 🟢🟡🔴 3 Seviye | [İncele](./52-Robotist_Denge_Koprusu) |
 
 *Yeni dersler düzenli olarak eklenecektir!* 🎛️
 

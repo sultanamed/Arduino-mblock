@@ -2,9 +2,11 @@
 
 **Yükü seç, yerini değiştir, dengeyi keşfet.** Mavi veya pembe mühendis Robotist ile köyün üç taşıma sorununu çöz. Numaratörden kilogramı gir, joystick ile yükü adım adım ilerlet, **#** ile deneyi başlat. Dengesiz düzenekte tabliye eğilir; hareketli yük güvenlik ağına kayabilir. Buzzer, dengesizlik arttıkça daha sık uyarır.
 
-![Mühendis Robotist Denge Köprüsü oyun ekranı](Oyun_Ekrani.jpg)
+![Mühendis Robotist Denge Köprüsü: yükü ilerlet ve dengeyi dene](Tanitim.gif)
 
-**[Deneme paketini indir — ZIP · 2,38 MB](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52/Robotist_Denge_Koprusu_Deneme_Paketi.zip)**
+**Yükü ilerlet → kilogramı gir → # ile dengeyi dene.** Tanıtımda oyunun yük hareketi ve denge animasyonları gösterilir. [Tanıtım GIF’ini indir — 14,5 saniye · 0,64 MB](Tanitim.gif).
+
+**[Deneme paketini indir — ZIP · 2,38 MB](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52-Robotist_Denge_Koprusu/Robotist_Denge_Koprusu_Deneme_Paketi.zip)**
 
 ZIP yalnız **6 dosya** içerir: `Robotist_Denge_Koprusu.mblock`, çevrimdışı başlangıç rehberi ve dört bağlantı görseli. Oyun görselleri, animasyonlar ve Uno programı mBlock dosyasına gömülüdür. Ayrı Python veya seri köprü kurulumu gerekmez.
 
