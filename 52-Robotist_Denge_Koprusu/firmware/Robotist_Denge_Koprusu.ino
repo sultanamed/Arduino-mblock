@@ -1,6 +1,7 @@
-/* Robotist Denge Koprusu — Uno, 4x4 matrix keypad, 16x2 I2C LCD.
+/* Robotist Denge Koprusu — Uno, 4x4 matrix keypad, joystick and buzzer.
  * Hardware assumptions: 8 passive keypad conductors on D4,D5,D6,D7,D8,D9,D11,D13 in ANY order;
- * common PCF8574 LCD backpack (RS=P0,RW=P1,E=P2,BL=P3,D4..D7=P4..P7), SDA=A4,SCL=A5.
+ * LCD is not required: the mBlock screen guides keypad calibration.
+ * An optional PCF8574 LCD is auto-detected (RS=P0,RW=P1,E=P2,BL=P3,D4..D7=P4..P7), SDA=A4,SCL=A5.
  * D10 buzzer signal defaults to a directly-drivable LOW-CURRENT PASSIVE PIEZO.
  * Unknown active/magnetic sounders are NOT validated by this firmware/configuration.
  * Never flashed/tested on the user's board during generation.

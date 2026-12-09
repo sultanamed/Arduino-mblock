@@ -10,9 +10,9 @@ Her ders; konu anlatımı, devre şeması (Tinkercad/Görsel), Arduino C/C++ kod
 
 [![Mühendis Robotist: yükü seç, konumu değiştir, dengeyi keşfet](./52-Robotist_Denge_Koprusu/Tanitim.gif)](./52-Robotist_Denge_Koprusu)
 
-**Arduino Uno + joystick + numaratör + LCD + D10 buzzer.** Kolay, orta ve zor üç görevde kütle, destekten uzaklık ve dengeyi keşfet. Joystick ile yükü ilerlet, numaratörle kilogramı gir, **#** ile deneyini başlat. Mevcut numaratör, LCD ve buzzer bağlantıları korunur; kart olmadan klavyeyle de oynanır.
+**Arduino Uno + joystick + numaratör + D10 buzzer.** Beş başlangıç, beş orta ve beş zor görevde dengeyi keşfet. Başlangıçta yüklerin yeri sabittir; orta ve zorda joystick ile yükü ilerlet. Numaratörle hesapladığın kilogramı gir, **#** ile deneyini başlat. LCD gerekmez; kart olmadan klavyeyle de oynanır.
 
-**[Deneme paketini indir (ZIP · 2,36 MB)](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52-Robotist_Denge_Koprusu/Robotist_Denge_Koprusu_Deneme_Paketi.zip)** · **[52 · Oyun, bağlantılar ve kurulum](./52-Robotist_Denge_Koprusu)**
+**[Deneme paketini indir (ZIP · 2,34 MB)](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52-Robotist_Denge_Koprusu/Robotist_Denge_Koprusu_Deneme_Paketi.zip)** · **[52 · Oyun, bağlantılar ve kurulum](./52-Robotist_Denge_Koprusu)**
 
 Otomatik testler geçti; son mBlock oynanışı ve gerçek donanım denemesi bekliyor.
 
@@ -108,7 +108,7 @@ Otomatik testler geçti; son mBlock oynanışı ve gerçek donanım denemesi bek
 | **49** | [Fıstık'ın İlk Uçuşu — Mesafe Sensörlü Kuş Oyunu](./49-Fistikin_Ilk_Ucusu) | 🟡 Orta Seviye | [İncele](./49-Fistikin_Ilk_Ucusu) |
 | **50** | [Robotist Şef — Kesir Mutfağı · D4 / D12](https://github.com/sultanamed/Arduino-mblock/tree/main/50-Robotist_Sef_Kesir_Mutfagi) | 🟡 Orta Seviye | [İncele](https://github.com/sultanamed/Arduino-mblock/tree/main/50-Robotist_Sef_Kesir_Mutfagi) |
 | **51** | [Robotist Apartmanı — Avludaki Şenlik](./51-Robotist_Apartmani) | 🟢🟡🔴 3 Seviye | [İncele](./51-Robotist_Apartmani) |
-| **52** | [Mühendis Robotist — Denge Köprüsü](./52-Robotist_Denge_Koprusu) | 🟢🟡🔴 3 Seviye | [İncele](./52-Robotist_Denge_Koprusu) |
+| **52** | [Mühendis Robotist — Denge Köprüsü](./52-Robotist_Denge_Koprusu) | 🟢🟡🔴 15 Görev | [İncele](./52-Robotist_Denge_Koprusu) |
 
 *Yeni dersler düzenli olarak eklenecektir!* 🎛️
 

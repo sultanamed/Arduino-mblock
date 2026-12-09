@@ -1,72 +1,73 @@
 # 52 · Mühendis Robotist — Denge Köprüsü
 
-**Yükü seç, yerini değiştir, dengeyi keşfet.** Mavi veya pembe mühendis Robotist ile köyün üç taşıma sorununu çöz. Numaratörden kilogramı gir, joystick ile yükü adım adım ilerlet, **#** ile deneyi başlat. Dengesiz düzenekte tabliye eğilir; hareketli yük güvenlik ağına kayabilir. Buzzer, dengesizlik arttıkça daha sık uyarır.
+**Başlangıçta dengeyi keşfet, sonra joystick ile yükü taşı.** Mavi veya pembe mühendis Robotist ile **5 başlangıç + 5 orta + 5 zor, toplam 15 görev** çöz. Numaratörden hesapladığın kilogramı gir ve **#** ile deneyi başlat. Başlangıçta yüklerin yeri sabittir; orta ve zorda joystick ile uzaklığı değiştirirsin.
 
-![Mühendis Robotist Denge Köprüsü: yükü ilerlet ve dengeyi dene](Tanitim.gif)
+![Mühendis Robotist Denge Köprüsü tanıtımı](Tanitim.gif)
 
-**Yükü ilerlet → kilogramı gir → # ile dengeyi dene.** Tanıtımda oyunun yük hareketi ve denge animasyonları gösterilir. [Tanıtım GIF’ini indir — 14,5 saniye · 0,64 MB](Tanitim.gif).
+[Tanıtım GIF’ini indir — 19,4 saniye · 1,12 MB](Tanitim.gif) · **[Deneme paketini indir — ZIP · 2,34 MB](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52-Robotist_Denge_Koprusu/Robotist_Denge_Koprusu_Deneme_Paketi.zip)**
 
-**[Deneme paketini indir — ZIP · 2,36 MB](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52-Robotist_Denge_Koprusu/Robotist_Denge_Koprusu_Deneme_Paketi.zip)**
+ZIP yalnız **5 dosya** içerir: `Robotist_Denge_Koprusu.mblock`, çevrimdışı başlangıç rehberi ve üç bağlantı görseli. Görseller, animasyonlar ve Uno programı mBlock dosyasına gömülüdür. Ayrı Python veya seri köprü kurulumu gerekmez.
 
-ZIP yalnız **6 dosya** içerir: `Robotist_Denge_Koprusu.mblock`, çevrimdışı başlangıç rehberi ve dört bağlantı görseli. Oyun görselleri, animasyonlar ve Uno programı mBlock dosyasına gömülüdür. Ayrı Python veya seri köprü kurulumu gerekmez.
+**Sürüm durumu:** Deneme sürümüdür. Gerçek Uno/joystick/numaratör/buzzer ve son mBlock uygulama oynanışı ayrıca doğrulanacaktır.
 
-**Sürüm durumu:** Otomatik oyun ve seri iletişim testleri geçti. Son sürümün mBlock uygulamasındaki oynanışı ve gerçek Uno/joystick/numaratör/LCD/buzzer denemesi henüz tamamlanmadı; bu paket deneme sürümüdür.
+## 15 görevde ne öğrenilir?
 
-## Üç bölümde ne öğrenilir?
-
-| Bölüm | Gerçek hayat sorunu | Öğrenme hedefi |
+| Seviye | Görevler | Çocuğun yapacağı |
 | --- | --- | --- |
-| **Kolay · Fidanlar karşıya geçsin** | Köy bahçesine fidan kasaları aktarılacak. Karşı yükün kütlesini ve konumunu seç. | Kütle ve destek noktasına uzaklık birlikte dengeyi etkiler. Birden fazla doğru çözüm olabilir. |
-| **Orta · Kütüphane için kitaplar** | Elinde yalnızca 4 kg karşı yük var; kitapları dengeleyerek aktar. | Daha küçük kütle, destekten daha uzağa konularak daha büyük kütleyi dengeleyebilir. |
-| **Zor · Atölyenin son sevkiyatı** | Birden fazla yükü dengele ve sağ taraftaki toplam 7 kg sınırını aşma. | Etkileri topla; denge ve taşıma sınırı koşullarını birlikte değerlendir. |
+| **Başlangıç · 5 görev** | İki eş yük, daha dolu sepet, iki küçük yükü toplama, kasaları birleştirme ve eksik kütleyi tamamlama. | Yükler aynı uzaklıkta ve sabit durur. Yalnız kilogramı hesapla, gir ve dene. Joystick/ok tuşları konumu değiştirmez; yük kayıp düşmez. |
+| **Orta · 5 görev** | Kütüphaneye farklı kitap kolilerini ulaştır; sonraki görevlerde eldeki blok veya yük sınırını da gözet. | Kütle ile uzaklığı birlikte düşün. Joystick ile yükü 1–3 m konumları arasında taşı. Birden fazla doğru çözüm olabilir. |
+| **Zor · 5 görev** | Atölyenin birden fazla yükünü, sabit karşı yükü ve her görevde belirtilen toplam yük sınırını birlikte değerlendir. | Sol ve sağ etkileri topla; hem dengeyi sağla hem kapasite koşuluna uy. |
 
-Her deneyden önce hangi tarafın aşağı ineceğini tahmin et; sonucu inceleyip yeniden dene. Aynı yerçekiminde iki tarafın **kütle × destekten uzaklık** toplamları karşılaştırılır. Ekrandaki **kg·m**, bu karşılaştırmanın birimidir; gerçek kuvvet momentinin birimi N·m'dir. Eğilme ve kayma, kavramı anlatan animasyonlardır; gerçek köprü dayanım hesabı değildir.
+Kütleyi çocuk hesaplayıp girer; oyun doğru cevabı otomatik doldurmaz. **1–9 kg kısıtı kaldırıldı:** iki basamaklı pozitif tam sayılar da girilebilir. Görevde özel bir blok veya kapasite şartı varsa ekranda belirtilir. Orta seviyedeki uygun görevde **6 kg × 2 m**, **12 kg × 1 m** ile de dengelenebilir.
+
+Aynı yerçekiminde iki tarafın **kütle × destekten uzaklık** toplamları karşılaştırılır. kg·m bir karşılaştırma değeridir; gerçek kuvvet momentinin birimi N·m'dir. Eğilme ve kayma kavramı anlatan animasyonlardır; gerçek köprü dayanım hesabı değildir.
 
 ## Malzemeler ve bağlantılar
 
-Arduino Uno, USB veri kablosu, 4×4 numaratör, 16×2 I2C LCD, iki eksenli joystick, doğrudan sürülmeye uygun düşük akımlı pasif piezo buzzer ve jumper kablolar gerekir. LCD ve joystick için ortak 5V/GND dağıtımında breadboard veya uygun Y dağıtıcı kullanılır.
+- Arduino Uno ve USB veri kablosu
+- 4×4, 16 tuşlu, 8 pinli numaratör
+- İki eksenli, GND/+5V/VRx/VRy/SW pinli joystick
+- Doğrudan sürülmeye uygun düşük akımlı pasif piezo buzzer
+- 14 jumper kablo; breadboard zorunlu değil
 
-**Mevcut LCD, numaratör ve buzzer aynı pinlerde kalabilir; joystick'i ekle.** Bağlantıları aşağıdaki tabloyla karşılaştır ve USB çıkarılmışken yap.
+**LCD ekran kullanılmıyor.** Eski ekranı USB çıkarılmışken ayır. Onun kullandığı 5V ve GND bağlantısını joystick'e ver; A4 ve A5 boş kalır. Numaratör ve D10 buzzer pinleri korunur.
 
 | Parça | Arduino Uno bağlantısı |
 | --- | --- |
-| Numaratörün şemadaki 1–8 uçları | **D4, D5, D6, D7, D8, D9, D11, D13** |
-| LCD GND / VCC | Ortak GND / 5V |
-| LCD SDA / SCL | **A4 / A5** |
-| Buzzer + / − | **D10 / GND** |
-| Joystick GND / +5V | Ortak GND / 5V |
+| Joystick +5V | **5V** |
+| Joystick GND | POWER sırasındaki **5V'nin hemen yanındaki GND** |
 | Joystick VRx / VRy | **A0 / A1** |
-| Joystick SW | Kullanılmıyor; boş bırak |
+| Joystick SW | Boş bırak |
+| Numaratörün şemadaki 1–8 uçları | **D4, D5, D6, D7, D8, D9, D11, D13** |
+| Buzzer + / − | **D10 / POWER sırasındaki diğer GND** |
 
-Numaratörün tuşları sana, kablosu aşağı bakarken uçları soldan sağa say. Sekiz ucuna 5V veya GND bağlanmaz. Joystick'in sağ-sol hareketi A0'dan okunur; A1 bu oyunda hareket komutu üretmez. Uno'nun tek 5V soketini ortak güç hattına bağla; LCD ve joystick'i bu hattan ayrı jumperlarla besle.
+Numaratörün tuşları sana, kablosu aşağı bakarken uçları soldan sağa say. Sekiz ucuna 5V veya GND bağlanmaz. Joystick'in sağ-sol hareketi A0'dan okunur; A1 bu oyunda hareket komutu üretmez. Joystick'i açılışta ortada bırak.
 
-**[1 · LCD](baglantilar/01_LCD_Arduino_Uno.png)** · **[2 · Numaratör](baglantilar/02_Numarator_Arduino_Uno.png)** · **[3 · Buzzer](baglantilar/03_Buzzer_Son_Kontrol.png)** · **[4 · Joystick ve ortak güç](baglantilar/04_Joystick_Ortak_Guc.png)**
+**[1 · Joystick](baglantilar/01_Joystick_Arduino_Uno.png)** · **[2 · Numaratör](baglantilar/02_Numarator_Arduino_Uno.png)** · **[3 · Buzzer](baglantilar/03_Buzzer_Son_Kontrol.png)**
 
-![Joystick ve ortak güç bağlantısı](baglantilar/04_Joystick_Ortak_Guc.png)
-
-İlk üç şema LCD, numaratör ve buzzer bağlantılarını gösterir. Dördüncü şema joystick'i ve ortak güç bağlantısını ekler.
+![Joystick bağlantısı](baglantilar/01_Joystick_Arduino_Uno.png)
 
 ## İndir, aç, oyna
 
-1. ZIP'i bir klasöre çıkar; **BASLA_BURADAN.html** dosyasını aç. Dört bağlantı görseli bu rehberde bulunur.
-2. mBlock 5 masaüstünde **Dosya → Bilgisayarınızdan aç** ile **Robotist_Denge_Koprusu.mblock** dosyasını aç. Yeşil bayrağa bas; önce **KLAVYE** modunda mühendisini ve bölümünü seç.
-3. Donanımla oynamak için bağlantıları tamamla, joystick'i ortada bırak ve Uno'yu USB veri kablosuyla bağla. mBlock'ta **Arduino Uno → Bağlan → Yükle** modunda dosyaya gömülü hazır programı karta yükle. İlk kullanımda resmi Arduino Uno ve Upload Mode Broadcast uzantılarının indirilmesi gerekebilir.
-4. Bu yükleme, karttaki önceki programın yerine Denge Köprüsü programını koyar. Önceki uyumlu tuş eşlemesi korunur. Eşleme yoksa LCD'nin istediği 16 tuşa sırayla basıp bırak: **1 2 3 A · 4 5 6 B · 7 8 9 C · * 0 # D**.
-5. USB bağlı kalsın. Yeşil bayraktan sonra menüde **ARDUINO** modunu seç. Numaratörle kütleyi yaz, joystick ile konumu seç ve **#** ile dene.
+1. Bağlantıları USB çıkarılmışken yap. ZIP'i bir klasöre çıkar; resimli **BASLA_BURADAN.html** rehberini aç.
+2. mBlock 5 masaüstünde **Dosya → Bilgisayarınızdan aç** ile **Robotist_Denge_Koprusu.mblock** dosyasını aç. Kart olmadan denemek için yeşil bayrak ve **KLAVYE** modunu kullan.
+3. Donanım için Uno'yu USB veri kablosuyla bağla. **Arduino Uno → Bağlan → Yükle** modunda dosyaya gömülü hazır programı karta yükle. Bu işlem karttaki önceki programı değiştirir. İlk kullanımda resmi Arduino Uno ve Upload Mode Broadcast uzantılarının indirilmesi gerekebilir.
+4. USB bağlı kalsın. Yeşil bayraktan sonra **ARDUINO** modunu seç. Eski uyumlu tuş eşlemesi korunur. Eşleme yoksa **bilgisayardaki oyun ekranında** gösterilen tuşlara sırayla basıp bırak: **1 2 3 A · 4 5 6 B · 7 8 9 C · * 0 # D**. Kurulum kartı tamamlanınca kapanır; ayrı ekran gerekmez.
+5. Mühendisini ve seviyeyi seç. Başlangıçta kilogramı gir; orta ve zorda joystick ile konumu da ayarla. **#** ile dene; başarılı görevden sonra **#** ile devam et.
 
 | Kontrol | İşlev |
 | --- | --- |
-| 0–9 | Kütleyi kilogram olarak gir; sayı ekranda görünür. |
-| Joystick sağ-sol / klavye ← → | Yükü 1–3 m konumları arasında ilerlet; bırakınca yerinde kalır. |
+| 0–9 tuşları | Bir veya iki basamaklı kilogramı yaz. |
+| Joystick sağ-sol / klavye ← → | Orta ve zorda yükü 1–3 m arasında ilerlet; bırakınca yerinde kalır. Başlangıçta yerler sabittir. |
 | # / Enter | Deneyi başlat; başarıdan sonra devam et. |
 | * / X | Son rakamı sil. |
-| A / B / C / D | Ayrıntı / ipucu / bölümü yeniden başlat / sesi aç-kapat. |
+| A / B / C / D | Ayrıntı / ipucu / görevi yeniden başlat / sesi aç-kapat. |
 | M | Menüye dön. |
 
-Ekrandaki **TUŞLAR** düğmesi numaratörün ekran karşılığını açar. Buzzer'ın uyarı sıklığı ve süresi değişir; ses yüksekliği ayarlanmaz.
+**TUŞLAR** düğmesi numaratörün ekran karşılığını açar. Buzzer uyarısının sıklığı ve süresi değişir; ses yüksekliği ayarlanmaz.
 
 ## Doğrulama ve kod
 
-Son oyun motorunda **810 Scratch VM kontrolü ve 42 fizik durumu**, native mBlock paketinde **465 seri alıcı ve içerik koruma kontrolü** geçti. Uno kodu AVR için derlendi. ZIP bütünlüğü, gömülü oyun ve rehberin yerel bağlantıları doğrulandı. Gerçek donanım ve son mBlock oynanış kontrolü bekliyor.
+Son sürümde **5.856 oyun kontrolü / 210 fizik durumu** ve **542 native paket, seri alıcı ve entegrasyon kontrolü** geçti. Görev geçişleri, iki basamaklı kütle girişi ve LCD olmadan ekrandan tuş eşleme doğrulandı. Uno kodu AVR için derlendi. ZIP bütünlüğü ve rehberin yerel bağlantıları kontrol edildi. Bu kontroller gerçek donanım ve native mBlock oynanışı yerine geçmez.
 
 Uno programını incelemek için: [Robotist_Denge_Koprusu.ino](firmware/Robotist_Denge_Koprusu.ino). Oynamak için ayrıca indirmen gerekmez.
