@@ -6,19 +6,22 @@ Her ders; konu anlatımı, devre şeması (Tinkercad/Görsel), Arduino C/C++ kod
 
 ---
 
-## ⚖️ Son Arduino Çalışması: Mühendis Robotist · Denge Köprüsü
+## ⚖️ 52 · Mühendis Robotist — Denge Köprüsü
 
 [![Mühendis Robotist: yükü seç, konumu değiştir, dengeyi keşfet](./52-Robotist_Denge_Koprusu/Tanitim.gif)](./52-Robotist_Denge_Koprusu)
 
-**Arduino Uno + joystick + numaratör + LCD + D10 buzzer.** Kolay, orta ve zor üç görevde kütle, destekten uzaklık ve dengeyi keşfet. Joystick ile yükü ilerlet, numaratörle kilogramı gir, **#** ile deneyini başlat. Apartmanı projesinin bağlantıları korunur; kart olmadan klavyeyle de oynanır.
+**Arduino Uno + joystick + numaratör + LCD + D10 buzzer.** Kolay, orta ve zor üç görevde kütle, destekten uzaklık ve dengeyi keşfet. Joystick ile yükü ilerlet, numaratörle kilogramı gir, **#** ile deneyini başlat. Mevcut numaratör, LCD ve buzzer bağlantıları korunur; kart olmadan klavyeyle de oynanır.
 
-**[Deneme paketini indir (ZIP · 2,38 MB)](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52-Robotist_Denge_Koprusu/Robotist_Denge_Koprusu_Deneme_Paketi.zip)** · **[52 · Oyun, bağlantılar ve kurulum](./52-Robotist_Denge_Koprusu)**
+**[Deneme paketini indir (ZIP · 2,36 MB)](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52-Robotist_Denge_Koprusu/Robotist_Denge_Koprusu_Deneme_Paketi.zip)** · **[52 · Oyun, bağlantılar ve kurulum](./52-Robotist_Denge_Koprusu)**
 
 Otomatik testler geçti; son mBlock oynanışı ve gerçek donanım denemesi bekliyor.
 
 ---
 
-## 📬 Robotist Apartmanı · Avludaki Şenlik
+<details>
+<summary><strong>Önceki oyunlar · 49–51</strong></summary>
+
+### 📬 51 · Robotist Apartmanı — Avludaki Şenlik
 
 [![Robotist Apartmanı: doğru zili bul ve komşulara yardım et](./51-Robotist_Apartmani/Oynanis.gif)](./51-Robotist_Apartmani)
 
@@ -28,7 +31,7 @@ Otomatik testler geçti; son mBlock oynanışı ve gerçek donanım denemesi bek
 
 ---
 
-## 👨‍🍳 Robotist Şef · Kesir Mutfağı
+### 👨‍🍳 50 · Robotist Şef — Kesir Mutfağı
 
 [![Robotist Şef: sensörle miktar seç, kesirleri hesapla](./50-Robotist_Sef_Kesir_Mutfagi/Oynanis.png)](https://github.com/sultanamed/Arduino-mblock/tree/main/50-Robotist_Sef_Kesir_Mutfagi)
 
@@ -38,7 +41,7 @@ Otomatik testler geçti; son mBlock oynanışı ve gerçek donanım denemesi bek
 
 ---
 
-## 🐦 Fıstık'ın İlk Uçuşu
+### 🐦 49 · Fıstık'ın İlk Uçuşu
 
 [![Fıstık'ın İlk Uçuşu: gündüz, gün batımı ve gece rotalarında sensörle uçuş](./49-Fistikin_Ilk_Ucusu/tanitim/Fistikin_Ilk_Ucusu_Afis.png)](./49-Fistikin_Ilk_Ucusu)
 
@@ -47,6 +50,8 @@ Otomatik testler geçti; son mBlock oynanışı ve gerçek donanım denemesi bek
 **[Öğrenci paketini indir (ZIP)](./49-Fistikin_Ilk_Ucusu/Fistikin_Ilk_Ucusu_Ogrenci_Paketi.zip?raw=true)** · **[Oyun, kurulum ve bağlantı şeması](./49-Fistikin_Ilk_Ucusu)**
 
 ---
+
+</details>
 
 ## 📚 Ders İçeriği (Müfredat)
 

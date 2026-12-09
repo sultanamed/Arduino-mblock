@@ -6,7 +6,7 @@
 
 **Yükü ilerlet → kilogramı gir → # ile dengeyi dene.** Tanıtımda oyunun yük hareketi ve denge animasyonları gösterilir. [Tanıtım GIF’ini indir — 14,5 saniye · 0,64 MB](Tanitim.gif).
 
-**[Deneme paketini indir — ZIP · 2,38 MB](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52-Robotist_Denge_Koprusu/Robotist_Denge_Koprusu_Deneme_Paketi.zip)**
+**[Deneme paketini indir — ZIP · 2,36 MB](https://raw.githubusercontent.com/sultanamed/Arduino-mblock/main/52-Robotist_Denge_Koprusu/Robotist_Denge_Koprusu_Deneme_Paketi.zip)**
 
 ZIP yalnız **6 dosya** içerir: `Robotist_Denge_Koprusu.mblock`, çevrimdışı başlangıç rehberi ve dört bağlantı görseli. Oyun görselleri, animasyonlar ve Uno programı mBlock dosyasına gömülüdür. Ayrı Python veya seri köprü kurulumu gerekmez.
 
@@ -22,11 +22,11 @@ ZIP yalnız **6 dosya** içerir: `Robotist_Denge_Koprusu.mblock`, çevrimdışı
 
 Her deneyden önce hangi tarafın aşağı ineceğini tahmin et; sonucu inceleyip yeniden dene. Aynı yerçekiminde iki tarafın **kütle × destekten uzaklık** toplamları karşılaştırılır. Ekrandaki **kg·m**, bu karşılaştırmanın birimidir; gerçek kuvvet momentinin birimi N·m'dir. Eğilme ve kayma, kavramı anlatan animasyonlardır; gerçek köprü dayanım hesabı değildir.
 
-## Malzemeler ve hazır Apartmanı bağlantısı
+## Malzemeler ve bağlantılar
 
 Arduino Uno, USB veri kablosu, 4×4 numaratör, 16×2 I2C LCD, iki eksenli joystick, doğrudan sürülmeye uygun düşük akımlı pasif piezo buzzer ve jumper kablolar gerekir. LCD ve joystick için ortak 5V/GND dağıtımında breadboard veya uygun Y dağıtıcı kullanılır.
 
-**[51 · Robotist Apartmanı](../51-Robotist_Apartmani) kurulumu korunur.** LCD, numaratör ve buzzer kablolarını değiştirme; joystick'i ekle. Bağlantıları USB çıkarılmışken yap.
+**Mevcut LCD, numaratör ve buzzer aynı pinlerde kalabilir; joystick'i ekle.** Bağlantıları aşağıdaki tabloyla karşılaştır ve USB çıkarılmışken yap.
 
 | Parça | Arduino Uno bağlantısı |
 | --- | --- |
@@ -44,14 +44,14 @@ Numaratörün tuşları sana, kablosu aşağı bakarken uçları soldan sağa sa
 
 ![Joystick ve ortak güç bağlantısı](baglantilar/04_Joystick_Ortak_Guc.png)
 
-İlk üç şema Apartmanı projesindeki görsellerle aynıdır. Dördüncü şema joystick'i ve ortak güç bağlantısını ekler.
+İlk üç şema LCD, numaratör ve buzzer bağlantılarını gösterir. Dördüncü şema joystick'i ve ortak güç bağlantısını ekler.
 
 ## İndir, aç, oyna
 
 1. ZIP'i bir klasöre çıkar; **BASLA_BURADAN.html** dosyasını aç. Dört bağlantı görseli bu rehberde bulunur.
 2. mBlock 5 masaüstünde **Dosya → Bilgisayarınızdan aç** ile **Robotist_Denge_Koprusu.mblock** dosyasını aç. Yeşil bayrağa bas; önce **KLAVYE** modunda mühendisini ve bölümünü seç.
 3. Donanımla oynamak için bağlantıları tamamla, joystick'i ortada bırak ve Uno'yu USB veri kablosuyla bağla. mBlock'ta **Arduino Uno → Bağlan → Yükle** modunda dosyaya gömülü hazır programı karta yükle. İlk kullanımda resmi Arduino Uno ve Upload Mode Broadcast uzantılarının indirilmesi gerekebilir.
-4. Bu yükleme, karttaki Apartmanı programının yerine Denge Köprüsü programını koyar. Önceki uyumlu tuş eşlemesi korunur. Eşleme yoksa LCD'nin istediği 16 tuşa sırayla basıp bırak: **1 2 3 A · 4 5 6 B · 7 8 9 C · * 0 # D**.
+4. Bu yükleme, karttaki önceki programın yerine Denge Köprüsü programını koyar. Önceki uyumlu tuş eşlemesi korunur. Eşleme yoksa LCD'nin istediği 16 tuşa sırayla basıp bırak: **1 2 3 A · 4 5 6 B · 7 8 9 C · * 0 # D**.
 5. USB bağlı kalsın. Yeşil bayraktan sonra menüde **ARDUINO** modunu seç. Numaratörle kütleyi yaz, joystick ile konumu seç ve **#** ile dene.
 
 | Kontrol | İşlev |
