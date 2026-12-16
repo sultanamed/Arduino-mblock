@@ -82,16 +82,17 @@ uint16_t crc16(const uint8_t *p,uint8_t length){
   while(length--){crc^=*p++;for(uint8_t b=0;b<8;b++)crc=(crc&1)?(crc>>1)^0xa001:crc>>1;}
   return crc;
 }
-uint16_t mapCRC(const StoredMap &m){
-  uint8_t data[34];data[0]=m.version;data[1]=m.count;
-  for(uint8_t i=0;i<16;i++){data[2+i*2]=m.pairs[i]&255;data[3+i*2]=m.pairs[i]>>8;}
+// mBlock inserts declarations before StoredMap. Keep the public signatures on primitive types.
+uint16_t mapCRC(uint8_t version,uint8_t count,const uint16_t *pairs){
+  uint8_t data[34];data[0]=version;data[1]=count;
+  for(uint8_t i=0;i<16;i++){data[2+i*2]=pairs[i]&255;data[3+i*2]=pairs[i]>>8;}
   return crc16(data,sizeof(data));
 }
-bool validMatrix(const StoredMap &m){
+bool validMatrix(const uint16_t *pairs){
   uint8_t adjacency[8]={0},degree[8]={0};int8_t sides[8];
   for(uint8_t i=0;i<8;i++)sides[i]=-1;
   for(uint8_t i=0;i<16;i++){
-    uint8_t a=m.pairs[i]>>8,b=m.pairs[i]&255;
+    uint8_t a=pairs[i]>>8,b=pairs[i]&255;
     if(a>=b || b>=8 || (adjacency[a]&(1<<b)))return false;
     adjacency[a]|=1<<b;adjacency[b]|=1<<a;degree[a]++;degree[b]++;
   }
@@ -109,10 +110,10 @@ bool validMatrix(const StoredMap &m){
 }
 bool loadMap(){
   EEPROM.get(0,keymap);
-  return keymap.magic==MAP_MAGIC && keymap.version==MAP_VERSION && keymap.count==16 && keymap.crc==mapCRC(keymap) && validMatrix(keymap);
+  return keymap.magic==MAP_MAGIC && keymap.version==MAP_VERSION && keymap.count==16 && keymap.crc==mapCRC(keymap.version,keymap.count,keymap.pairs) && validMatrix(keymap.pairs);
 }
 void saveMap(){
-  keymap.magic=MAP_MAGIC;keymap.version=MAP_VERSION;keymap.count=16;keymap.crc=mapCRC(keymap);
+  keymap.magic=MAP_MAGIC;keymap.version=MAP_VERSION;keymap.count=16;keymap.crc=mapCRC(keymap.version,keymap.count,keymap.pairs);
   uint32_t invalid=0;EEPROM.put(0,invalid); // Commit marker written last.
   const uint8_t *bytes=(const uint8_t*)&keymap;
   for(uint8_t i=4;i<sizeof(StoredMap);i++)EEPROM.update(i,bytes[i]);
@@ -145,7 +146,7 @@ uint16_t scanKey(){
 uint8_t lcdAddress=0;bool lcdFound=false;char lcdRows[2][17]={{0},{0}};
 void lcdExp(uint8_t v){if(!lcdFound)return;Wire.beginTransmission(lcdAddress);Wire.write(v|8);Wire.endTransmission();}
 void lcdNibble(uint8_t v){lcdExp(v);lcdExp(v|4);delayMicroseconds(1);lcdExp(v&~4);delayMicroseconds(40);}
-void lcdByte(uint8_t v,bool data=false){lcdNibble((v&0xf0)|(data?1:0));lcdNibble(((v<<4)&0xf0)|(data?1:0));}
+void lcdByte(uint8_t v,bool data){lcdNibble((v&0xf0)|(data?1:0));lcdNibble(((v<<4)&0xf0)|(data?1:0));}
 bool lcdProbe(uint8_t address){Wire.beginTransmission(address);return Wire.endTransmission()==0;}
 void lcdInit(){
   Wire.begin();Wire.setClock(100000);
@@ -155,7 +156,7 @@ void lcdInit(){
   for(uint8_t a=0x38;a<=0x3f && !lcdAddress;a++)if(lcdProbe(a))lcdAddress=a;
   lcdFound=lcdAddress!=0;if(!lcdFound)return;
   delay(40);lcdNibble(0x30);delay(5);lcdNibble(0x30);delayMicroseconds(150);lcdNibble(0x30);lcdNibble(0x20);
-  lcdByte(0x28);lcdByte(0x0c);lcdByte(0x06);lcdByte(0x01);delay(2);
+  lcdByte(0x28,false);lcdByte(0x0c,false);lcdByte(0x06,false);lcdByte(0x01,false);delay(2);
 }
 void lcdLine(uint8_t row,const char *text){
   if(row>1)return;char clean[17];uint8_t i=0;
@@ -163,7 +164,7 @@ void lcdLine(uint8_t row,const char *text){
   while(i<16)clean[i++]=' ';clean[16]=0;
   if(!memcmp(lcdRows[row],clean,17))return;
   memcpy(lcdRows[row],clean,17);
-  if(lcdFound){lcdByte(0x80|(row?0x40:0));for(uint8_t j=0;j<16;j++)lcdByte(clean[j],true);}
+  if(lcdFound){lcdByte(0x80|(row?0x40:0),false);for(uint8_t j=0;j<16;j++)lcdByte(clean[j],true);}
 }
 
 uint32_t bootId=0,issuedSeq=0;
@@ -284,7 +285,7 @@ void keyPressed(uint16_t pair){
     for(uint8_t i=0;i<calibrationIndex;i++)if(keymap.pairs[i]==pair){lcdLine(1,"AYNI TUS, TEKRAR");return;}
     keymap.pairs[calibrationIndex++]=pair;
     if(calibrationIndex==16){
-      if(!validMatrix(keymap)){calibrationIndex=0;lcdLine(0,"AYAR GECERSIZ");lcdLine(1,"1 ILE YENIDEN");return;}
+      if(!validMatrix(keymap.pairs)){calibrationIndex=0;lcdLine(0,"AYAR GECERSIZ");lcdLine(1,"1 ILE YENIDEN");return;}
       saveMap();calibrated=true;calibrating=false;lcdLine(0,"TUSLAR HAZIR");lcdLine(1,"mBlock bekleniyor");
     }else calibrationPrompt();
     return;
